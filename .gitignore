@@ -1,0 +1,12 @@
+# Bot token - never commit
+.env
+.env.*
+!.env.example
+
+# Backups and Python cache
+*.bak
+*.bak[0-9]*
+__pycache__/
+*.pyc
+venv/
+.venv/
